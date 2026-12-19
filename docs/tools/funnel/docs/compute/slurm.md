@@ -43,7 +43,7 @@ It is recommended to update the submit file template so that the
 `funnel worker run` command takes a config file as an argument
 (e.g. `funnel worker run --config /opt/funnel_config.yml --taskID {{.TaskId}}`)
 
-Download the [Slurm submit template](https://github.com/calypr/funnel/blob/738ab75a7056321d82cf57d9781d0af5a4433da6/website/static/funnel-config-examples/slurm-template.txt)
+Download the [Slurm submit template](https://github.com/calypr/funnel/blob/056635477fbc4560bdd084313126f8db37727010/website/static/funnel-config-examples/slurm-template.txt)
 to `/etc/funnel/slurm-template.txt`, then configure Funnel to read it:
 
 ```yaml
